@@ -5,7 +5,7 @@ Para garantizar un ciclo de vida de Machine Learning (ML) robusto, colaborativo 
 ## Diagrama de la Arquitectura
 
 <p align="center">
-  <img src="../docs/images/Arquitectura de Pipeline.png" alt="Arquitectura del Pipeline MLOps" width="100%">
+  <img src="https://raw.githubusercontent.com/RobbeAlex/churn-mlops-project/main/docs/images/Arquitectura%20de%20Pipeline.png" alt="Arquitectura del Pipeline MLOps" width="100%">
 </p>
 
 ## Flujo de Trabajo (Pipeline)
