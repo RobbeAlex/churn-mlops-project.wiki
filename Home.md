@@ -4,10 +4,6 @@
 
 Este proyecto simula un entorno laboral real para resolver un problema de clasificación clave en la industria de telecomunicaciones: **Predecir si un cliente cancelará su servicio (Churn)**. A través de este Wiki, documentamos a detalle cada componente de la solución y las prácticas de MLOps aplicadas.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/RobbeAlex/churn-mlops-project/main/docs/images/banner.png" alt="MLOps Churn Prediction Banner" width="100%">
-</p>
-
 ## 🎯 Objetivo del Proyecto
 
 Desarrollar un sistema de Machine Learning end-to-end automatizado, reproducible y escalable. Esto incluye desde la ingesta de datos y el entrenamiento de modelos, hasta el despliegue de una API para la inferencia, asegurando prácticas de integración continua (CI) y metodologías rigurosas de desarrollo de software para IA.
