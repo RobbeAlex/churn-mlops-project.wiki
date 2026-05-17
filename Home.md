@@ -12,13 +12,13 @@ Desarrollar un sistema de Machine Learning end-to-end automatizado, reproducible
 
 Navega por las secciones del Wiki para entender cada aspecto del pipeline:
 
-1. 🏗️ **[Arquitectura y Tecnologías](./Arquitectura y Tecnologias)**: Diseño del pipeline MLOps, stack tecnológico usado y flujo de datos.
-2. 🚀 **[Guía de Instalación y Uso](./Guia de Instalacion y Uso)**: Cómo configurar el entorno (Docker/Virtualenv) y ejecutar la API o re-entrenar el modelo.
-3. 📊 **[Datos y Preprocesamiento](./Datos y Preprocesamiento)**: Todo sobre el dataset *Telco Customer Churn*, su origen, limpieza y transformaciones.
-4. 🧠 **[Modelado y Experimentación](./Modelado y Experimentacion)**: Detalles del Random Forest, métricas (Accuracy, Recall) y seguimiento con MLflow y DVC.
-5. 🌐 **[Despliegue de la API](./Despliegue de la API)**: Uso de la API REST construida con FastAPI, endpoints y ejemplos de *request/response*.
-6. ✅ **[Calidad de Código y Pruebas](./Calidad de Codigo y Pruebas)**: Flujos de CI, `pytest`, cobertura de código y uso de `pre-commit`.
-7. ⚖️ **[Consideraciones Éticas](./Consideraciones Eticas)**: Análisis crítico de los datos, sesgos potenciales e impacto social del modelo.
+1. 🏗️ **[Arquitectura y Tecnologías](./Arquitectura-y-Tecnologias)**: Diseño del pipeline MLOps, stack tecnológico usado y flujo de datos.
+2. 🚀 **[Guía de Instalación y Uso](./Guia-de-Instalacion-y-Uso)**: Cómo configurar el entorno (Docker/Virtualenv) y ejecutar la API o re-entrenar el modelo.
+3. 📊 **[Datos y Preprocesamiento](./Datos-y-Preprocesamiento)**: Todo sobre el dataset *Telco Customer Churn*, su origen, limpieza y transformaciones.
+4. 🧠 **[Modelado y Experimentación](./Modelado-y-Experimentacion)**: Detalles del Random Forest, métricas (Accuracy, Recall) y seguimiento con MLflow y DVC.
+5. 🌐 **[Despliegue de la API](./Despliegue-de-la-API)**: Uso de la API REST construida con FastAPI, endpoints y ejemplos de *request/response*.
+6. ✅ **[Calidad de Código y Pruebas](./Calidad-de-Codigo-y-Pruebas)**: Flujos de CI, `pytest`, cobertura de código y uso de `pre-commit`.
+7. ⚖️ **[Consideraciones Éticas](./Consideraciones-Eticas)**: Análisis crítico de los datos, sesgos potenciales e impacto social del modelo.
 
 ---
 
