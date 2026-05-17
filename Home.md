@@ -5,7 +5,7 @@
 Este proyecto simula un entorno laboral real para resolver un problema de clasificación clave en la industria de telecomunicaciones: **Predecir si un cliente cancelará su servicio (Churn)**. A través de este Wiki, documentamos a detalle cada componente de la solución y las prácticas de MLOps aplicadas.
 
 <p align="center">
-  <img src="../docs/images/banner.png" alt="MLOps Churn Prediction Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/RobbeAlex/churn-mlops-project/main/docs/images/banner.png" alt="MLOps Churn Prediction Banner" width="100%">
 </p>
 
 ## 🎯 Objetivo del Proyecto
@@ -27,3 +27,4 @@ Navega por las secciones del Wiki para entender cada aspecto del pipeline:
 ---
 
 > **Tip para Colaboradores**: Si deseas contribuir, asegúrate de leer primero la sección de **Calidad de Código y Pruebas** para entender nuestros estándares de código antes de enviar un Pull Request.
+
